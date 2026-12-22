@@ -5,7 +5,7 @@ A classic, interactive browser-based Snake Game built with **React** and **Vite*
 Run And Play ➜  Local:   http://localhost:5173/
 
 ## 🚀 Live Demo
-🔗 **[Play Live on Vercel](#)** *(Add your Vercel live link here once deployed)*
+🔗 **[Play Live on Vercel](#)** (https://snake-game-react-eight-woad.vercel.app/)
 
 ---
 
