@@ -2,6 +2,8 @@
 
 A classic, interactive browser-based Snake Game built with **React** and **Vite**. Designed with a sleek dark neon theme, progressive speed mechanics, and responsive on-screen D-pad controls for seamless play on both desktop and mobile devices.
 
+Run And Play ➜  Local:   http://localhost:5173/
+
 ## 🚀 Live Demo
 🔗 **[Play Live on Vercel](#)** *(Add your Vercel live link here once deployed)*
 
