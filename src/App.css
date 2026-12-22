@@ -1,0 +1,18 @@
+/*.like-container {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+}
+
+.btn {
+  padding: 8px 16px;
+  font-size: 16px;
+  border: 1px solid #888;
+  border-radius: 6px;
+  background-color: #f0f0f0;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #e2e2e2;
+}*/
